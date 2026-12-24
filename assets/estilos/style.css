@@ -137,12 +137,19 @@ main div.hero video {
     border-radius: 8px;
     font-weight: bolder;
     font-family: var(--font-subtit);
+    transition: background-color .3s ease, color .3s ease;
 }
 
 .content a:hover {
     background-color: white;
     color: #d69825;
     cursor: pointer;
+}
+
+article#coment {
+    margin: auto;
+    width: 80%;
+    
 }
 
 h2#mcrit1 {
@@ -177,6 +184,7 @@ h2#mcrit2 {
 section#cont-crit {
     font-family: var(--font-pad);
     display: flex;
+    justify-content: space-between;
     color: white;
     width: 100%;
 }
@@ -184,11 +192,13 @@ section#cont-crit {
 div.crit {
     display: grid;
     gap: 20px;
-    grid-template-rows: 40% auto;
-    grid-template-columns: 22% auto;
-    width: 30%;
-    margin: 25px;
-    padding: 15px;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: 1fr auto;
+    width: 31%;
+    height: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 20px;
     background-color: #1f1f2e;
     text-align: justify;
     border-radius: 8px;
@@ -235,3 +245,88 @@ div.crit p {
 }
 
 
+section#sto {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: 1fr 2fr;
+    margin: auto;
+}
+
+hr.lin {
+    position: relative;
+    display: inline-block;
+    margin-right: 18px;
+    border: 0;
+    border-top: 2px solid #c99e55;
+    width: 3%;
+}
+
+h2#hsto1 {
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    font-family: var(--font-subtit);
+    font-weight: 450;
+    color: #c99e55;
+    margin-top: 20px;
+    font-size: 1.3em;
+}
+
+h2#hsto2 {
+    font-family: var(--font-tit);
+    font-weight: 500;
+    font-size: 3.5em;
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+section#sto h3 {
+    display: inline-block;
+    font-family: var(--font-subtit);
+    color: #c99e55;
+    font-weight: 600;
+}
+
+div#isto {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+div#isto p {
+    display: inline-block;
+    color: rgb(202, 202, 202);
+    text-align: justify;
+    width: 90%;
+    align-content: center;
+    line-height: 1.6em;
+    margin: 20px 0;
+}
+
+div#isto a {
+    font-family: var(--font-subtit);
+    display: inline-block;
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #c99e55;
+    color: #c99e55;
+    text-decoration: none;
+    transition: color .3s ease, border .3s ease;
+}
+
+div#isto a:hover {
+    color: white;
+    border: 2px solid white;
+}
+
+section#sto img {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    display: inline-block;
+    object-fit: cover;
+    width: 100%;
+    height: 75%;
+    align-self: center;
+    margin-top: 20px;
+    border-radius: 8px;
+}
