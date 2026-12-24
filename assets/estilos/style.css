@@ -330,3 +330,146 @@ section#sto img {
     margin-top: 20px;
     border-radius: 8px;
 }
+
+div#hexp {
+    text-align: center;
+    margin: 50px;
+}
+
+div#hexp h2 {
+    text-transform: uppercase;
+    font-weight: 500;
+    font-family: var(--font-subtit);
+    color: #c99e55;
+    font-size: 1.2em;
+    padding: 10px;
+}
+
+div#hexp h3 {
+    font-family: var(--font-tit);
+    font-weight: 500;
+    font-size: 3em;
+    padding: 10px;
+    color: white;
+}   
+
+div#hexp h4 {
+    font-family: var(--font-subtit);
+    font-size: 1em;
+    font-weight: 400;
+    color: #b5b4b4;
+    padding: 7px;
+}
+
+section#exp {
+    display: flex;
+    flex-direction: column;
+}
+
+section#exp img {
+    object-fit: cover;
+    object-position: center bottom;
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    border-radius: 8px 8px 0 0;
+}
+
+section#exp div {
+    display: flex;
+}
+
+button.bexp {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 20px;
+    font-family: var(--font-subtit);
+    border: 0;
+    background-color: #1f1f2e;
+    border: 2px solid #2a2a3b;
+    color: rgb(164, 164, 164);
+    font-weight: 600;
+    transition: color .3s ease, border .3s ease;
+}
+
+button.bexp:hover {
+    top: -1px;
+    color: #c99e55;
+    border: 2px solid #c99e55;
+    cursor: pointer;
+}
+
+footer {
+    border-top: 3px solid #d69825;
+    margin-top: 100px;
+    background-color: #1f1f2e;
+}
+
+footer section#fpri {
+    display: flex;
+    justify-content: center;
+}
+
+footer div {
+    width: 25%;
+    color: white;
+    padding: 20px;
+    margin: 60px 20px;
+}
+
+footer div h1 {
+    font-family: var(--font-tit);
+    font-weight: 500;
+    color: #da9d2c;
+}
+
+footer div h2 {
+    font-family: var(--font-subtit);
+    color: #c99e55;
+    font-weight: 500;
+    font-size: 1.1em;
+    text-transform: uppercase;
+}
+
+footer hr {
+    padding: 6px;
+    border: 0;
+    border-bottom: 1px solid #3f3f5c;
+}
+
+footer div p {
+    font-size: .6em;
+    font-family: var(--font-subtit);
+    font-weight: 400;
+    color: #a9a8a8;
+    margin: 20px 0;
+}
+
+footer div p#icons {
+    color: #d8a444;
+    font-size: 1em;
+}
+
+footer div p#icons svg {
+    background-color: #da9d2c24;
+    padding: 4px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+footer section#fpri ul {
+    list-style-type: none;
+}
+
+footer section#fpri ul li {
+    padding: 8px 0;
+}
+
+footer section#fpri ul li a {
+    text-decoration: none;
+    color: #a9a8a8;
+}
+
+footer section#fpri ul li a:hover {
+    text-decoration: underline;
+}

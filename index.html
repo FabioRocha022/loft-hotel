@@ -115,9 +115,73 @@
             </div>
             <img src="assets/assets/media/hotel-img.jpg" alt="">
         </section>
+
+        <div id="hexp">
+            <h2><i class="fa-solid fa-star"></i> Our spaces</h2>
+            <h3>Explore our facilities</h3>
+            <h4>Discover the best we have to offer during your stay</h4>
+        </div>
+        <section id="exp">
+            <img id="img" src="assets/assets/media/hotel-room.jpg" alt="">
+            <div>
+                <button style="border-radius: 0 0 0 8px;" class="bexp" onclick="room()"><i class="fa-solid fa-bed"></i>  Bedroom</button>
+                <button class="bexp" onclick="pool()"><i class="fa-solid fa-person-swimming"></i>  Swimming pool</button>
+                <button style="border-radius: 0 0 8px 0;" class="bexp" onclick="spa()"><i class="fa-solid fa-spa"></i>  Spa</button>
+            </div>
+        </section>
     </article>
 
+    <footer>
+        <section id="fpri">
+            <div>
+                <h1><i class="fa-solid fa-crown"></i> YOURHOTEL</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, veritatis voluptate omnis, beatae ea debitis cupiditate laborum aliquam vero</p>
+                <p id="icons"><i class="fa-brands fa-instagram"></i> <i class="fa-brands fa-facebook"></i> <i class="fa-brands fa-linkedin-in"></i> <i class="fa-brands fa-youtube"></i></p>
+            </div>
+            <div>
+                <h2>Navigation</h2>
+                <hr>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Our story</a></li>
+                    <li><a href="">Rooms & Suites</a></li>
+                    <li><a href="">Facilities & Leisure</a></li>
+                    <li><a href="">Reviews</a></li>
+                    <li><a href="">Contacts</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contacts</h2>
+                <hr>
+            </div>
+            <div>
+                <h2>Bookings & News</h2>
+                <hr>
+            </div>
+        </section>
+        <hr>
+        <section id="fsec">
+            <span>2026</span>
+        </section>
 
-    <script src="https://kit.fontawesome.com/84075f436e.js" crossorigin="anonymous"></script>
-</body>
+    </footer>
+
+
+    <script  src="https://kit.fontawesome.com/84075f436e.js" crossorigin="anonymous"></script>
+    <script>
+        let m = document.getElementById("img")
+
+        function room() {
+            m.src = "assets/assets/media/hotel-room.jpg";
+        }
+
+        function pool() {
+            m.src = "assets/assets/media/pool.jpg";
+        }
+
+        function spa() {
+            m.src = "assets/assets/media/spa.jpg"
+        }
+    </script>
+</body> 
 </html>
