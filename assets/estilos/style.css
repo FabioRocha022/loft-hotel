@@ -470,6 +470,60 @@ footer section#fpri ul li a {
     color: #a9a8a8;
 }
 
+footer section#fpri ul li {
+    color: #a9a8a8;
+    padding: 8px 0;
+}
+
+footer section#fpri ul li svg {
+    color: #c99e55;
+}
+
 footer section#fpri ul li a:hover {
     text-decoration: underline;
+}
+
+footer form input#iemail {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+
+footer form input#sub {
+    padding: 8px;
+    border-radius: 5px;
+    color: white;
+    background-color: #d69825;
+    border: 1px solid white;
+}
+
+footer form input#sub:hover {
+    cursor: pointer;
+    background-color: white;
+    color: #d69825;
+}
+
+footer div#fbook p {
+    font-size: .7em;
+}
+
+footer div#afbook {
+    padding: 8px 0;
+    margin:10px 0;
+    width: 100%;
+}
+
+footer div#afbook a {
+    padding: 8px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    background-color: #d69825;
+    border: 1px solid white;
+}   
+
+footer div#afbook a:hover {
+    cursor: pointer;
+    background-color: white;
+    color: #d69825;
 }
